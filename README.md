@@ -11,19 +11,26 @@ This README is for whoever wants to change the plugin. How to use it is in the p
 
 ## Installation
 
+**Live demo**: [https://nikorion.github.io/TW-Detect-Language/](https://nikorion.github.io/TW-Detect-Language/) — it opens in your browser's language when it is French, German or Spanish, in English otherwise.
+
 **From the nikorion plugin library** (TiddlyWiki then offers each new version as an update):
 
 1. On [nikorion.github.io/TW-Plugin-Library](https://nikorion.github.io/TW-Plugin-Library/), drag the **nikorion plugin library** button onto your wiki (once per wiki).
 2. Open *Control Panel → Plugins → Get more plugins → Open plugin library*, choose the nikorion tab and install **Detect Language**.
 
+**By hand**: download [`TW-Detect-Language-Plugin.json`](https://nikorion.github.io/TW-Detect-Language/TW-Detect-Language-Plugin.json) and drag it onto your wiki.
+
 Then install the language plugins you want to offer (Languages tab of the official library). Requires TiddlyWiki ≥ 5.3.5.
 
 ## Getting started
 
-This repository has no dev wiki, no `package.json` and no build: the plugin is developed through the wikis that load it (any nikorion `TW-*` repository).
+```bash
+pnpm install
+pnpm dev      # dev wiki with hot reload; the URL (random free port) is printed on start
+pnpm build    # dist/TW-Detect-Language-Plugin.json and the demo in docs/
+```
 
-1. A dev wiki run through `pnpm dev` ([tw-dev](https://github.com/nikorion/tw-dev)) resolves `nikorion/detect-language` by itself. Any other Node.js wiki: link `src/detect-language` as `$TIDDLYWIKI_PLUGIN_PATH/nikorion/detect-language`, then list `"nikorion/detect-language"` in the `plugins` of its `tiddlywiki.info`.
-2. Run `pnpm dev` in a wiki that lists the plugin. Its hot reload watches this plugin's sources too: a change to `startup.js` or `plugin.info` restarts that wiki's server.
+The dev wiki (`wiki/`) loads French, German and Spanish. Its Playground shows the browser language, the wiki language and where it comes from (detected or chosen by hand), lets you choose a language and go back to the browser's. It is left out of the published demo, which opens on the plugin itself. The dev wikis of the other nikorion plugins load this plugin too, through [tw-dev](https://github.com/nikorion/tw-dev).
 
 ## Source layout
 

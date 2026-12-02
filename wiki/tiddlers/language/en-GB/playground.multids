@@ -1,0 +1,12 @@
+title: $:/nikorion/language/en-GB/Playground/
+
+Title: ! Detect Language playground
+Intro: The wiki opened in the browser's language if a matching language plugin is installed (French, German and Spanish here), in English otherwise. A language chosen below always wins; delete it to go back to the browser's language.
+Browser: Browser language
+Current: Wiki language
+Source: Source
+Chosen: chosen by hand (a real $:/language tiddler)
+Detected: detected (default value, never saved)
+Installed: Installed languages
+ChooseHeading: !! Choose a language by hand
+Reset: Back to the browser language

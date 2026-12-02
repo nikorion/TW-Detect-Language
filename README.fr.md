@@ -11,19 +11,26 @@ Ce README s'adresse à qui veut modifier le plugin. Son mode d'emploi est dans l
 
 ## Installation
 
+**Démo en ligne** : [https://nikorion.github.io/TW-Detect-Language/](https://nikorion.github.io/TW-Detect-Language/) — elle s'ouvre dans la langue de votre navigateur si c'est le français, l'allemand ou l'espagnol, en anglais sinon.
+
 **Depuis la bibliothèque de plugins nikorion** (TiddlyWiki propose ensuite chaque nouvelle version en mise à jour) :
 
 1. Sur [nikorion.github.io/TW-Plugin-Library](https://nikorion.github.io/TW-Plugin-Library/), glissez le bouton **Bibliothèque de plugins nikorion** sur votre wiki (une fois par wiki).
 2. Ouvrez *Panneau de contrôle → Plugins → Obtenir d'autres plugins → Ouvrir la bibliothèque de plugins*, choisissez l'onglet nikorion et installez **Detect Language**.
 
+**À la main** : téléchargez [`TW-Detect-Language-Plugin.json`](https://nikorion.github.io/TW-Detect-Language/TW-Detect-Language-Plugin.json) et glissez-le sur votre wiki.
+
 Installez ensuite les plugins de langue que vous voulez proposer (onglet Langues de la bibliothèque officielle). Nécessite TiddlyWiki ≥ 5.3.5.
 
 ## Prise en main
 
-Ce dépôt n'a ni wiki de dev, ni `package.json`, ni build : le plugin se développe à travers les wikis qui le chargent (n'importe quel dépôt `TW-*` de nikorion).
+```bash
+pnpm install
+pnpm dev      # wiki de dev avec rechargement à chaud ; l’URL (port libre aléatoire) s’affiche au démarrage
+pnpm build    # dist/TW-Detect-Language-Plugin.json et la démo dans docs/
+```
 
-1. Un wiki de dev lancé par `pnpm dev` ([tw-dev](https://github.com/nikorion/tw-dev)) résout `nikorion/detect-language` tout seul. Pour tout autre wiki Node.js : reliez `src/detect-language` sous le nom `$TIDDLYWIKI_PLUGIN_PATH/nikorion/detect-language`, puis ajoutez `"nikorion/detect-language"` aux `plugins` de son `tiddlywiki.info`.
-2. Lancez `pnpm dev` dans un wiki qui liste le plugin. Son rechargement à chaud surveille aussi les sources de ce plugin : une modification de `startup.js` ou de `plugin.info` redémarre le serveur de ce wiki.
+Le wiki de dev (`wiki/`) charge le français, l'allemand et l'espagnol. Son Playground affiche la langue du navigateur, celle du wiki et son origine (détectée ou choisie à la main), permet de choisir une langue puis de revenir à celle du navigateur. Il est exclu de la démo publiée, qui s'ouvre sur le plugin lui-même. Les wikis de dev des autres plugins nikorion chargent aussi ce plugin, grâce à [tw-dev](https://github.com/nikorion/tw-dev).
 
 ## Organisation des sources
 

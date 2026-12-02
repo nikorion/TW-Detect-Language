@@ -1,0 +1,24 @@
+created: 20261202120000000
+creator: nikorion
+modified: 20261202120000000
+modifier: nikorion
+title: Playground
+type: text/vnd.tiddlywiki
+
+<<dev-lingo "Playground/Title" mode="block">>
+
+<<dev-lingo "Playground/Intro" mode="block">>
+
+|!<<dev-lingo "Playground/Browser">> |<$text text={{$:/info/browser/language}}/> |
+|!<<dev-lingo "Playground/Current">> |<$text text={{{ [{$:/language}removeprefix[$:/languages/]] }}}/> |
+|!<<dev-lingo "Playground/Source">> |<%if [[$:/language]is[tiddler]] %><<dev-lingo "Playground/Chosen">><%else%><<dev-lingo "Playground/Detected">><%endif%> |
+|!<<dev-lingo "Playground/Installed">> |<$list filter="[plugin-type[language]removeprefix[$:/languages/]] en-GB +[sort[]]" join=", "><$text text=<<currentTiddler>>/></$list> |
+
+<<dev-lingo "Playground/ChooseHeading" mode="block">>
+
+{{$:/snippets/languageswitcher}}
+
+<$button>
+<$action-deletetiddler $tiddler="$:/language"/>
+<<dev-lingo "Playground/Reset">>
+</$button>

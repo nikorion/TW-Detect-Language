@@ -1,0 +1,12 @@
+title: $:/nikorion/language/fr-FR/Playground/
+
+Title: ! Terrain de jeu de Detect Language
+Intro: Le wiki s'est ouvert dans la langue du navigateur si un plugin de langue correspondant est installé (ici le français, l'allemand et l'espagnol), en anglais sinon. Une langue choisie ci-dessous l'emporte toujours ; supprimez-la pour revenir à la langue du navigateur.
+Browser: Langue du navigateur
+Current: Langue du wiki
+Source: Origine
+Chosen: choisie à la main (vrai tiddler $:/language)
+Detected: détectée (valeur par défaut, jamais enregistrée)
+Installed: Langues installées
+ChooseHeading: !! Choisir une langue à la main
+Reset: Revenir à la langue du navigateur
