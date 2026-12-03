@@ -1,8 +1,6 @@
 {
   "description": "TW-Detect-Language development wiki",
   "plugins": [
-    "tiddlywiki/filesystem",
-    "tiddlywiki/tiddlyweb",
     "nikorion/detect-language",
     "nikorion/dev-lingo",
     "nikorion/plugin-info-tree",
