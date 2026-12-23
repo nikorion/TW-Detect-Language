@@ -1,6 +1,6 @@
-title: $:/nikorion/language/en-GB/Playground/
+title: $:/nikorion/language/en-GB/Demo/
 
-Title: ! Detect Language playground
+Title: ! Detect Language demo
 Intro: The wiki opened in the browser's language if a matching language plugin is installed (French, German and Spanish here), in English otherwise. A language chosen below always wins; delete it to go back to the browser's language.
 Browser: Browser language
 Current: Wiki language

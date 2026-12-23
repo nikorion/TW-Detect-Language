@@ -30,7 +30,7 @@ pnpm dev      # dev wiki with hot reload; the URL (random free port) is printed 
 pnpm build    # dist/TW-Detect-Language-Plugin.json and the demo in docs/
 ```
 
-The dev wiki (`wiki/`) loads French, German and Spanish. Its Playground shows the browser language, the wiki language and where it comes from (detected or chosen by hand), lets you choose a language and go back to the browser's. It is left out of the published demo, which opens on the plugin itself. The dev wikis of the other nikorion plugins load this plugin too, through [tw-dev](https://github.com/nikorion/tw-dev).
+The dev wiki (`wiki/`) loads French, German and Spanish. Its Demo page shows the browser language, the wiki language and where it comes from (detected or chosen by hand), lets you choose a language and go back to the browser's. The published demo shows it too, after the plugin itself. The dev wikis of the other nikorion plugins load this plugin too, through [tw-dev](https://github.com/nikorion/tw-dev).
 
 ## Source layout
 
