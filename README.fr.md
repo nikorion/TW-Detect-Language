@@ -69,7 +69,7 @@ Ce plugin contourne une régression de TiddlyWiki qui mérite d'être corrigée 
 
 1. Refaire une recherche dans les tickets et les pull requests officiels.
 2. Ouvrir un ticket qui décrit la régression, avec un wiki minimal : `fr-FR` installé et l'action `$:/_Startup/SetLanguage`.
-3. Écrire le correctif sur une branche du fork ([nikorion/TiddlyWiki5](https://github.com/nikorion/TiddlyWiki5), clone local `C:\projects\tw\TiddlyWiki\TiddlyWiki5`), le tester dans un navigateur pour `$:/language` et pour `$:/theme`, puis ouvrir la pull request.
+3. Écrire le correctif sur une branche d’un fork de [TiddlyWiki5](https://github.com/TiddlyWiki/TiddlyWiki5), à créer, le tester dans un navigateur pour `$:/language` et pour `$:/theme`, puis ouvrir la pull request.
 
 **Pour ce plugin, ensuite.** Le garder même une fois le correctif publié : une action de démarrage ne peut qu'*écrire* `$:/language`, qui est alors enregistré avec le wiki. Ce plugin donne une valeur par défaut, jamais enregistrée, qui cède la place à un choix manuel.
 

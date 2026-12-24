@@ -69,7 +69,7 @@ This plugin works around a TiddlyWiki regression that is worth fixing upstream. 
 
 1. Search the upstream issues and pull requests again.
 2. Open an issue describing the regression, with a minimal wiki: `fr-FR` installed and the `$:/_Startup/SetLanguage` action.
-3. Write the fix on a branch of the fork ([nikorion/TiddlyWiki5](https://github.com/nikorion/TiddlyWiki5), local clone `C:\projects\tw\TiddlyWiki\TiddlyWiki5`), test it in a browser for both `$:/language` and `$:/theme`, then open the pull request.
+3. Write the fix on a branch of a fork of [TiddlyWiki5](https://github.com/TiddlyWiki/TiddlyWiki5), to be created, test it in a browser for both `$:/language` and `$:/theme`, then open the pull request.
 
 **For this plugin afterwards.** Keep it even once the fix is released: a startup action can only *write* `$:/language`, which is then saved with the wiki. This plugin gives a default that is never saved and gives way to a manual choice.
 
