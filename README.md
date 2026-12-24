@@ -30,6 +30,8 @@ pnpm dev      # dev wiki with hot reload; the URL (random free port) is printed 
 pnpm build    # dist/TW-Detect-Language-Plugin.json and the demo in docs/
 ```
 
+The dev wiki takes the Folio theme from the local sources of [TW-Themes](https://github.com/nikorion/TW-Themes). The demo does not hold it: it loads the published theme when it opens (`demo/online-theme.tid`), and opens with Vanilla if it cannot.
+
 The dev wiki (`wiki/`) loads French, German and Spanish. Its Demo page shows the browser language, the wiki language and where it comes from (detected or chosen by hand), lets you choose a language and go back to the browser's. The published demo shows it too, after the plugin itself. The dev wikis of the other nikorion plugins load this plugin too, through [tw-dev](https://github.com/nikorion/tw-dev).
 
 ## Source layout
