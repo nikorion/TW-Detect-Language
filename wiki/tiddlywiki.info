@@ -2,6 +2,10 @@
   "description": "TW-Detect-Language development wiki",
   "plugins": [
     "nikorion/detect-language",
+    "nikorion/folio",
+    "nikorion/palettes",
+    "nikorion/fonts",
+    "nikorion/scroll-layout",
     "nikorion/dev-lingo",
     "nikorion/plugin-info-tree"
   ],
