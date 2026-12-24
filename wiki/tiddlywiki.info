@@ -3,8 +3,7 @@
   "plugins": [
     "nikorion/detect-language",
     "nikorion/dev-lingo",
-    "nikorion/plugin-info-tree",
-    "nikorion/scroll-layout"
+    "nikorion/plugin-info-tree"
   ],
   "themes": [
     "tiddlywiki/vanilla"
