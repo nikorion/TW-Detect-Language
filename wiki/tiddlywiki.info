@@ -6,8 +6,7 @@
     "nikorion/palettes",
     "nikorion/fonts",
     "nikorion/scroll-layout",
-    "nikorion/dev-lingo",
-    "nikorion/plugin-info-tree"
+    "nikorion/dev-lingo"
   ],
   "themes": [
     "tiddlywiki/vanilla"
