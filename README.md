@@ -5,6 +5,8 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.3.5-blue)
 
+> **Moved (2027-01-02).** The plugin is now developed in [tw-dev](https://github.com/nikorion/tw-dev), folder `src/detect-language/`, and has left the nikorion plugin library. This repository stays as it was at version 0.2.0.
+
 Source of the [TiddlyWiki](https://tiddlywiki.com) plugin `$:/plugins/nikorion/detect-language` (Detect Language). It opens a wiki in the visitor's language: when the browser language matches a language plugin installed in the wiki, the whole interface appears in that language from the start. A language chosen by hand always wins, and nothing detected is ever saved.
 
 This README is for whoever wants to change the plugin. How to use it is in the plugin's own readme (`src/detect-language/language/<lang>/readme.tid`).
@@ -12,11 +14,6 @@ This README is for whoever wants to change the plugin. How to use it is in the p
 ## Installation
 
 **Live demo**: [https://nikorion.github.io/TW-Detect-Language/](https://nikorion.github.io/TW-Detect-Language/) — it opens in your browser's language when it is French, German or Spanish, in English otherwise.
-
-**From the nikorion plugin library** (TiddlyWiki then offers each new version as an update):
-
-1. On [nikorion.github.io/TW-Plugin-Library](https://nikorion.github.io/TW-Plugin-Library/), drag the **nikorion plugin library** button onto your wiki (once per wiki).
-2. Open *Control Panel → Plugins → Get more plugins → Open plugin library*, choose the nikorion tab and install **Detect Language**.
 
 **By hand**: download [`TW-Detect-Language-Plugin.json`](https://nikorion.github.io/TW-Detect-Language/TW-Detect-Language-Plugin.json) and drag it onto your wiki.
 
